@@ -1,0 +1,9 @@
+.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #5fc57e;
+}
+
+li .cursor-pointer:hover {
+  cursor: pointer;
+}
